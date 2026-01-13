@@ -1,0 +1,6 @@
+<svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="140" height="40" rx="10" fill="#EEF2FF"/>
+  <circle cx="20" cy="20" r="12" fill="#4F46E5"/>
+  <path d="M18 24L14 18.5L15.5 17L18 19.8L24.2 14L25.8 15.6L18 24Z" fill="white"/>
+  <text x="40" y="25" fill="#0F172A" font-family="Inter, Arial" font-size="16" font-weight="700">WorkNoted</text>
+</svg>

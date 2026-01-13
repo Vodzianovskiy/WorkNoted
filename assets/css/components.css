@@ -1,0 +1,203 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.15s ease, background 0.2s;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.25);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-strong);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+  background: var(--color-primary-strong);
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #e0f2fe;
+  color: #0b5394;
+  border-color: #bae6fd;
+}
+
+.btn-secondary:hover {
+  background: #bfdbfe;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-dark);
+}
+
+.btn-ghost:hover {
+  background: #f1f5f9;
+}
+
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.feature-card h3 {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eef2ff;
+  color: var(--color-primary-strong);
+  font-weight: 700;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #f1f5f9;
+  border-radius: 999px;
+  color: var(--color-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  background: #e0f2fe;
+  color: #075985;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 1px solid #bae6fd;
+}
+
+.badge-soft {
+  background: #eef2ff;
+  color: #3730a3;
+  border-color: #e0e7ff;
+}
+
+.card ul {
+  padding-left: 1.15rem;
+}
+
+.use-case h3 {
+  margin-bottom: 0.35rem;
+}
+
+input,
+textarea {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  background: #fff;
+  color: var(--color-dark);
+  transition: border 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.checkbox-wrapper label {
+  margin: 0;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.checkbox-wrapper a {
+  color: var(--color-primary);
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.25rem 0;
+}
+.line {
+  display: flex;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #5846f9;
+}
+
+.checkbox-group label {
+  display: inline;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  cursor: pointer;
+  color: #374151;
+}
+
+.checkbox-group label a {
+  color: #5846f9;
+  text-decoration: none;
+}
+
+.checkbox-group label a:hover {
+  text-decoration: underline;
+}
+
+.form-message.success {
+  color: #0f9d58;
+}
+
+.form-message.error {
+  color: #b91c1c;
+}

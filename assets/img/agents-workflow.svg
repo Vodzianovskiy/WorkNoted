@@ -1,0 +1,21 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="420" rx="20" fill="#F8FAFC"/>
+  <rect x="80" y="80" width="560" height="260" rx="16" fill="white" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="110" y="120" width="140" height="70" rx="12" fill="#EEF2FF" stroke="#E0E7FF"/>
+  <rect x="290" y="120" width="140" height="70" rx="12" fill="#E0F2FE" stroke="#BAE6FD"/>
+  <rect x="470" y="120" width="140" height="70" rx="12" fill="#FDE68A" stroke="#FBBF24"/>
+  <text x="140" y="160" fill="#0F172A" font-family="Inter, Arial" font-size="14" font-weight="700">Collect</text>
+  <text x="320" y="160" fill="#0F172A" font-family="Inter, Arial" font-size="14" font-weight="700">Assign</text>
+  <text x="506" y="160" fill="#0F172A" font-family="Inter, Arial" font-size="14" font-weight="700">Nudge</text>
+  <path d="M250 155H290" stroke="#4F46E5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M430 155H470" stroke="#4F46E5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M282 148L290 155L282 162" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M462 148L470 155L462 162" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="170" y="230" width="380" height="60" rx="14" fill="#F1F5F9"/>
+  <rect x="190" y="246" width="180" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="190" y="270" width="240" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="450" y="246" width="80" height="24" rx="10" fill="#4F46E5" opacity="0.9"/>
+  <circle cx="120" cy="90" r="8" fill="#4F46E5"/>
+  <circle cx="140" cy="90" r="8" fill="#10B981"/>
+  <circle cx="160" cy="90" r="8" fill="#F59E0B"/>
+</svg>
