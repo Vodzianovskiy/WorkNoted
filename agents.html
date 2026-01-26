@@ -1,262 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/assets/img/logo.jpg" />
-    <title>WorkNoted Custom Agents – Automate your workflows</title>
-    <meta
-      name="description"
-      content="Design custom agents with WorkNoted to automate follow-ups, updates, and workflow handoffs."
-    />
-    <meta
-      property="og:title"
-      content="WorkNoted Custom Agents – Automate your workflows"
-    />
-    <meta
-      property="og:description"
-      content="See how custom agents keep tasks and communication flowing in WorkNoted."
-    />
-    <meta property="og:image" content="assets/img/agents-workflow.svg" />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://worknoted.example.com/agents.html"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-    <link rel="stylesheet" href="assets/css/layout.css" />
-    <link rel="stylesheet" href="assets/css/components.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-bar">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/img/logo.jpg" />
+  <title>WorkNoted Custom Agents – Automate your workflows</title>
+  <meta name="description"
+    content="Design custom agents with WorkNoted to automate follow-ups, updates, and workflow handoffs." />
+  <meta property="og:title" content="WorkNoted Custom Agents – Automate your workflows" />
+  <meta property="og:description" content="See how custom agents keep tasks and communication flowing in WorkNoted." />
+  <meta property="og:image" content="assets/img/agents-workflow.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://worknoted.example.com/agents.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">
+        <img src="assets/img/logo-worknoted.svg" alt="WorkNoted logo" />
+        <span>WorkNoted</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="product.html">Product</a>
+        <a href="agents.html">Agents</a>
+        <a href="faq.html">FAQ / Legal</a>
+        <a class="btn btn-ghost" href="https://gumroad.com/worknoted" target="_blank" rel="noopener">Get WorkNoted</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Custom agents</p>
+        <h1>Automate updates, follow-ups, and workflows with agents</h1>
+        <p class="lede">
+          Define lightweight automations that keep your projects moving—no
+          heavy integrations required.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request an agent</a>
+          <a class="btn btn-secondary" href="product.html">See the product</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/img/agents-workflow.svg" alt="Automation workflow illustration" />
+        <div class="mini-card">
+          <p class="mini-title">Agent: On-call follow-up</p>
+          <p class="mini-body">
+            Collect updates, assign owners, and nudge until resolved.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header">
+        <p class="eyebrow">What agents do</p>
+        <h2>Flexible automations tailored to your workflows</h2>
+        <p class="section-lede">
+          Choose from prebuilt patterns or request a custom agent for your
+          team.
+        </p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card feature-card">
+          <div class="icon-circle">↻</div>
+          <h3>Recurring updates</h3>
+          <p>
+            Weekly status pings that collect updates, summarize risks, and
+            assign next steps.
+          </p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-circle">📨</div>
+          <h3>Stakeholder summaries</h3>
+          <p>
+            Automated digests for clients or leaders, using notes and tasks
+            you already track.
+          </p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-circle">🛠</div>
+          <h3>Runbooks & escalations</h3>
+          <p>
+            Trigger checklists for incidents, handoffs, and approvals with
+            clear ownership.
+          </p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-circle">⏱</div>
+          <h3>Deadlines & reminders</h3>
+          <p>
+            On-time nudges and reminders that keep deliverables on track
+            across teams.
+          </p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-circle">🔗</div>
+          <h3>System bridges</h3>
+          <p>
+            Simple hooks that mirror updates between tools without building
+            heavy integrations.
+          </p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-circle">✅</div>
+          <h3>Quality checks</h3>
+          <p>
+            Preflight and QA checklists that ensure consistency before
+            shipping.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-header narrow">
+        <p class="eyebrow">Request a custom agent</p>
+        <h2>Tell us what you want to automate</h2>
+        <p class="section-lede">
+          Share your use case and we’ll configure an agent that fits your
+          workflow.
+        </p>
+      </div>
+      <div class="form-card card">
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Name *</span>
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email *</span>
+              <input type="email" name="email" required placeholder="you@company.com" />
+            </label>
+            <label>
+              <span>Company (optional)</span>
+              <input type="text" name="company" placeholder="Company" />
+            </label>
+            <label class="full">
+              <span>Use case / request *</span>
+              <textarea name="request" rows="4" required placeholder="Describe what you’d like to automate"></textarea>
+            </label>
+            <div class="checkbox-group full">
+              <input type="checkbox" id="privacy-agree" name="privacy" required
+                aria-label="I agree to the privacy policy." />
+              <label for="privacy-agree">
+                I agree to the <a href="/faq.html#privacy">privacy policy</a>
+              </label>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              Submit request
+            </button>
+            <p class="form-note">We’ll reply within 2 business days.</p>
+          </div>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
         <a class="logo" href="index.html">
           <img src="assets/img/logo-worknoted.svg" alt="WorkNoted logo" />
           <span>WorkNoted</span>
         </a>
-        <button
-          class="nav-toggle"
-          aria-expanded="false"
-          aria-controls="primary-nav"
-        >
-          <span></span><span></span><span></span>
-        </button>
-        <nav id="primary-nav" class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="product.html">Product</a>
-          <a href="agents.html">Agents</a>
-          <a href="faq.html">FAQ / Legal</a>
-          <a
-            class="btn btn-ghost"
-            href="https://gumroad.com/worknoted"
-            target="_blank"
-            rel="noopener"
-            >Get WorkNoted</a
-          >
-        </nav>
+        <p class="footer-copy">
+          Notes, tasks, and workflows that keep teams aligned.
+        </p>
       </div>
-    </header>
-
-    <main>
-      <section class="hero container">
-        <div class="hero-content">
-          <p class="eyebrow">Custom agents</p>
-          <h1>Automate updates, follow-ups, and workflows with agents</h1>
-          <p class="lede">
-            Define lightweight automations that keep your projects moving—no
-            heavy integrations required.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Request an agent</a>
-            <a class="btn btn-secondary" href="product.html">See the product</a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <img
-            src="assets/img/agents-workflow.svg"
-            alt="Automation workflow illustration"
-          />
-          <div class="mini-card">
-            <p class="mini-title">Agent: On-call follow-up</p>
-            <p class="mini-body">
-              Collect updates, assign owners, and nudge until resolved.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section container">
-        <div class="section-header">
-          <p class="eyebrow">What agents do</p>
-          <h2>Flexible automations tailored to your workflows</h2>
-          <p class="section-lede">
-            Choose from prebuilt patterns or request a custom agent for your
-            team.
-          </p>
-        </div>
-        <div class="grid cards-3">
-          <article class="card feature-card">
-            <div class="icon-circle">↻</div>
-            <h3>Recurring updates</h3>
-            <p>
-              Weekly status pings that collect updates, summarize risks, and
-              assign next steps.
-            </p>
-          </article>
-          <article class="card feature-card">
-            <div class="icon-circle">📨</div>
-            <h3>Stakeholder summaries</h3>
-            <p>
-              Automated digests for clients or leaders, using notes and tasks
-              you already track.
-            </p>
-          </article>
-          <article class="card feature-card">
-            <div class="icon-circle">🛠</div>
-            <h3>Runbooks & escalations</h3>
-            <p>
-              Trigger checklists for incidents, handoffs, and approvals with
-              clear ownership.
-            </p>
-          </article>
-          <article class="card feature-card">
-            <div class="icon-circle">⏱</div>
-            <h3>Deadlines & reminders</h3>
-            <p>
-              On-time nudges and reminders that keep deliverables on track
-              across teams.
-            </p>
-          </article>
-          <article class="card feature-card">
-            <div class="icon-circle">🔗</div>
-            <h3>System bridges</h3>
-            <p>
-              Simple hooks that mirror updates between tools without building
-              heavy integrations.
-            </p>
-          </article>
-          <article class="card feature-card">
-            <div class="icon-circle">✅</div>
-            <h3>Quality checks</h3>
-            <p>
-              Preflight and QA checklists that ensure consistency before
-              shipping.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section container" id="contact">
-        <div class="section-header narrow">
-          <p class="eyebrow">Request a custom agent</p>
-          <h2>Tell us what you want to automate</h2>
-          <p class="section-lede">
-            Share your use case and we’ll configure an agent that fits your
-            workflow.
-          </p>
-        </div>
-        <div class="form-card card">
-          <form id="contact-form" novalidate>
-            <div class="form-grid">
-              <label>
-                <span>Name *</span>
-                <input
-                  type="text"
-                  name="name"
-                  required
-                  placeholder="Your name"
-                />
-              </label>
-              <label>
-                <span>Email *</span>
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  placeholder="you@company.com"
-                />
-              </label>
-              <label>
-                <span>Company (optional)</span>
-                <input type="text" name="company" placeholder="Company" />
-              </label>
-              <label class="full">
-                <span>Use case / request *</span>
-                <textarea
-                  name="request"
-                  rows="4"
-                  required
-                  placeholder="Describe what you’d like to automate"
-                ></textarea>
-              </label>
-              <div class="checkbox-group full">
-                <input
-                  type="checkbox"
-                  id="privacy-agree"
-                  name="privacy"
-                  required
-                  aria-label="I agree to the privacy policy."
-                />
-                <label for="privacy-agree">
-                  I agree to the <a href="/faq.html#privacy">privacy policy</a>
-                </label>
-              </div>
-            </div>
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary">
-                Submit request
-              </button>
-              <p class="form-note">We’ll reply within 2 business days.</p>
-            </div>
-            <p class="form-message" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <a class="logo" href="index.html">
-            <img src="assets/img/logo-worknoted.svg" alt="WorkNoted logo" />
-            <span>WorkNoted</span>
-          </a>
-          <p class="footer-copy">
-            Notes, tasks, and workflows that keep teams aligned.
-          </p>
-        </div>
-        <div class="footer-links">
-          <h4>Product</h4>
-          <a href="product.html">Overview</a>
-          <a href="agents.html">Custom agents</a>
-          <a href="faq.html">FAQ</a>
-        </div>
-        <div class="footer-links">
-          <h4>Legal</h4>
-          <a href="faq.html#privacy">Privacy</a>
-          <a href="faq.html#terms">Terms</a>
-          <a href="faq.html#cookies">Cookies</a>
-        </div>
-        <div class="footer-links">
-          <h4>Get WorkNoted</h4>
-          <a href="https://gumroad.com/worknoted" target="_blank" rel="noopener"
-            >Gumroad</a
-          >
-          <a href="mailto:hello@worknoted.com">Contact</a>
-        </div>
+      <div class="footer-links">
+        <h4>Product</h4>
+        <a href="product.html">Overview</a>
+        <a href="agents.html">Custom agents</a>
+        <a href="faq.html">FAQ</a>
       </div>
-      <div class="container footer-bottom">
-        <p>© 2026 WorkNoted. All rights reserved.</p>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <a href="faq.html#privacy">Privacy</a>
+        <a href="faq.html#terms">Terms</a>
+        <a href="faq.html#cookies">Cookies</a>
       </div>
-    </footer>
+      <div class="footer-links">
+        <h4>Get WorkNoted</h4>
+        <a href="https://gumroad.com/worknoted" target="_blank" rel="noopener">Gumroad</a>
+        <a href="mailto:hello@worknoted.com">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 WorkNoted. All rights reserved.</p>
+    </div>
+  </footer>
 
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/form.js"></script>
-  </body>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/form.js"></script>
+</body>
+
 </html>

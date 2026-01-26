@@ -1,0 +1,822 @@
+/**
+ * WorkNoted Animations
+ * 
+ * This file contains smooth, modern CSS animations designed to enhance
+ * user experience without being overwhelming. All animations use
+ * transform and opacity for optimal performance.
+ * 
+ * Animation Principles:
+ * - Use transform and opacity (GPU-accelerated properties)
+ * - Keep durations between 200-400ms for interactions
+ * - Use easing functions for natural motion
+ * - Respect prefers-reduced-motion for accessibility
+ */
+
+/* ============================================
+   REDUCE MOTION PREFERENCE
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ============================================
+   KEYFRAME DEFINITIONS
+   ============================================ */
+
+/**
+ * Fade in from bottom - Used for scroll-triggered content
+ */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/**
+ * Fade in - Simple entrance animation
+ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/**
+ * Scale in - For cards and visual elements
+ */
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/**
+ * Slide in from right - For hero visuals
+ */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/**
+ * Pulse - Subtle attention grabber
+ */
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/**
+ * Shimmer - For loading states or highlights
+ */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/**
+ * Bounce in - For mini-cards and callouts
+ */
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(20px);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+
+    70% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/**
+ * Rotate - For icon circles on hover
+ */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   HEADER & NAVIGATION ANIMATIONS
+   ============================================ */
+
+/**
+ * Header fade-in on page load
+ * Creates a smooth entrance for the sticky header
+ */
+.site-header {
+    animation: fadeIn 0.4s ease-out;
+}
+
+/**
+ * Logo hover animation
+ * Subtle scale and color transition for brand recognition
+ */
+.logo {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.logo img {
+    transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+    transform: rotate(5deg) scale(1.1);
+}
+
+/**
+ * Navigation links hover effect
+ * Underline animation for better visual feedback
+ */
+.nav-links a {
+    position: relative;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    transform: translateY(-1px);
+}
+
+/**
+ * Mobile navigation toggle animation
+ * Hamburger menu icon transformation
+ */
+.nav-toggle {
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.nav-toggle:hover {
+    transform: scale(1.05);
+    background: #f1f5f9;
+}
+
+.nav-toggle span {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/**
+ * Mobile menu slide-in animation
+ */
+.nav-links {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links.is-open {
+    animation: fadeInUp 0.3s ease-out;
+}
+
+/* ============================================
+   HERO SECTION ANIMATIONS
+   ============================================ */
+
+/**
+ * Hero content entrance animation
+ * Staggered fade-in for text elements
+ */
+.hero-content {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.hero-content .eyebrow {
+    animation: fadeIn 0.5s ease-out 0.1s both;
+}
+
+.hero-content h1 {
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.hero-content .lede {
+    animation: fadeInUp 0.6s ease-out 0.3s both;
+}
+
+.hero-actions {
+    animation: fadeInUp 0.6s ease-out 0.4s both;
+}
+
+.hero-highlights {
+    animation: fadeInUp 0.6s ease-out 0.5s both;
+}
+
+/**
+ * Hero visual/image entrance
+ * Slide in from right for visual interest
+ */
+.hero-visual {
+    animation: slideInRight 0.8s ease-out 0.2s both;
+}
+
+.hero-visual img {
+    transition: transform 0.3s ease;
+}
+
+.hero-visual:hover img {
+    transform: scale(1.02);
+}
+
+/**
+ * Mini-card animation
+ * Bounce-in effect for attention
+ */
+.mini-card {
+    animation: bounceIn 0.8s ease-out 0.8s both;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mini-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.15);
+}
+
+/* ============================================
+   BUTTON ANIMATIONS
+   ============================================ */
+
+/**
+ * Enhanced button hover effects
+ * Lift and shadow increase for depth
+ */
+.btn {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.2s ease;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+    transition: transform 0.1s ease;
+}
+
+/**
+ * Primary button specific enhancements
+ */
+.btn-primary {
+    box-shadow: 0 14px 30px rgba(79, 70, 229, 0.25);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.35);
+}
+
+/**
+ * Secondary button ripple effect
+ */
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.2);
+}
+
+/* ============================================
+   CARD ANIMATIONS
+   ============================================ */
+
+/**
+ * Card hover effects
+ * Lift and shadow increase for interactive feedback
+ */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+    border-color: var(--color-primary);
+}
+
+/**
+ * Feature card icon circle animation
+ * Rotate and scale on card hover
+ */
+.feature-card:hover .icon-circle {
+    transform: rotate(360deg) scale(1.1);
+    background: var(--color-primary);
+    color: #fff;
+}
+
+.icon-circle {
+    transition: transform 0.5s ease, background 0.3s ease, color 0.3s ease;
+}
+
+/**
+ * Pricing card featured highlight
+ * Subtle pulse for featured pricing tier
+ */
+.pricing-card.featured {
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.pricing-card.featured:hover {
+    animation: none;
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* ============================================
+   SCROLL-TRIGGERED ANIMATIONS
+   ============================================ */
+
+/**
+ * Section header fade-in
+ * Triggered by JavaScript Intersection Observer when element enters viewport
+ */
+.section-header {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.section-header.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/**
+ * Feature cards stagger animation
+ * Sequential fade-in for grid items when they enter viewport
+ */
+.feature-card,
+.use-case,
+.layout-card,
+.pricing-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.feature-card.is-visible,
+.use-case.is-visible,
+.layout-card.is-visible,
+.pricing-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger delays for grid items (applied via nth-child) */
+.feature-card:nth-child(1).is-visible,
+.use-case:nth-child(1).is-visible,
+.layout-card:nth-child(1).is-visible,
+.pricing-card:nth-child(1).is-visible {
+    transition-delay: 0.1s;
+}
+
+.feature-card:nth-child(2).is-visible,
+.use-case:nth-child(2).is-visible,
+.layout-card:nth-child(2).is-visible,
+.pricing-card:nth-child(2).is-visible {
+    transition-delay: 0.2s;
+}
+
+.feature-card:nth-child(3).is-visible,
+.use-case:nth-child(3).is-visible,
+.layout-card:nth-child(3).is-visible,
+.pricing-card:nth-child(3).is-visible {
+    transition-delay: 0.3s;
+}
+
+.feature-card:nth-child(4).is-visible,
+.use-case:nth-child(4).is-visible,
+.layout-card:nth-child(4).is-visible,
+.pricing-card:nth-child(4).is-visible {
+    transition-delay: 0.4s;
+}
+
+.feature-card:nth-child(5).is-visible,
+.use-case:nth-child(5).is-visible,
+.layout-card:nth-child(5).is-visible,
+.pricing-card:nth-child(5).is-visible {
+    transition-delay: 0.5s;
+}
+
+.feature-card:nth-child(6).is-visible,
+.use-case:nth-child(6).is-visible,
+.layout-card:nth-child(6).is-visible,
+.pricing-card:nth-child(6).is-visible {
+    transition-delay: 0.6s;
+}
+
+/**
+ * Step items sequential animation
+ * Triggered when steps enter viewport
+ */
+.step {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.step.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.step:nth-child(1).is-visible {
+    transition-delay: 0.1s;
+}
+
+.step:nth-child(2).is-visible {
+    transition-delay: 0.3s;
+}
+
+.step:nth-child(3).is-visible {
+    transition-delay: 0.5s;
+}
+
+/**
+ * FAQ items scroll animation
+ */
+.faq-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.faq-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.step-number {
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.step:hover .step-number {
+    transform: scale(1.1) rotate(5deg);
+    background: var(--color-primary-strong);
+}
+
+/* ============================================
+   BADGE & TAG ANIMATIONS
+   ============================================ */
+
+/**
+ * Badge hover effects
+ * Scale and color transition
+ */
+.badge,
+.badge-soft {
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    display: inline-block;
+}
+
+.badge:hover,
+.badge-soft:hover {
+    transform: scale(1.05);
+}
+
+/**
+ * Tag hover animation
+ * Lift and background change
+ */
+.tag {
+    transition: transform 0.2s ease, background 0.2s ease;
+    display: inline-block;
+}
+
+.tag:hover {
+    transform: translateY(-2px);
+    background: #e2e8f0;
+}
+
+/**
+ * Logo pill animation
+ * Subtle scale on hover
+ */
+.logo-pill {
+    transition: transform 0.2s ease, background 0.2s ease;
+    display: inline-block;
+}
+
+.logo-pill:hover {
+    transform: scale(1.05);
+    background: #e0e7ff;
+}
+
+/* ============================================
+   FORM ANIMATIONS
+   ============================================ */
+
+/**
+ * Input focus animation
+ * Enhanced focus state with smooth transition
+ */
+input,
+textarea {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    transform: translateY(-1px);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1), 0 4px 12px rgba(79, 70, 229, 0.1);
+}
+
+/**
+ * Form message animations
+ * Slide in for success/error messages
+ */
+.form-message {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.form-message.success,
+.form-message.error {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeInUp 0.4s ease-out;
+}
+
+/**
+ * Checkbox animation
+ * Scale on interaction
+ */
+.checkbox-group input[type="checkbox"] {
+    transition: transform 0.2s ease;
+}
+
+.checkbox-group input[type="checkbox"]:checked {
+    transform: scale(1.1);
+}
+
+.checkbox-group input[type="checkbox"]:hover {
+    transform: scale(1.05);
+}
+
+/* ============================================
+   FAQ ANIMATIONS
+   ============================================ */
+
+/**
+ * FAQ item hover effect
+ * Subtle lift for interactivity
+ */
+.faq-item {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+/* ============================================
+   FOOTER ANIMATIONS
+   ============================================ */
+
+/**
+ * Footer link hover
+ * Color transition with underline
+ */
+.footer-links a {
+    position: relative;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.footer-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transition: width 0.3s ease;
+}
+
+.footer-links a:hover::after {
+    width: 100%;
+}
+
+.footer-links a:hover {
+    transform: translateX(4px);
+}
+
+/* ============================================
+   IMAGE ANIMATIONS
+   ============================================ */
+
+/**
+ * Image lazy-load fade-in
+ * Smooth appearance for images
+ */
+img {
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+img[loading="lazy"] {
+    opacity: 0;
+}
+
+img[loading="lazy"].loaded {
+    opacity: 1;
+    animation: fadeIn 0.6s ease-out;
+}
+
+/**
+ * Layout card images
+ * Scale on hover for visual interest
+ */
+.layout-card img {
+    transition: transform 0.4s ease;
+}
+
+.layout-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================
+   CTA SECTION ANIMATIONS
+   ============================================ */
+
+/**
+ * CTA section background animation
+ * Subtle gradient shift
+ */
+.cta {
+    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/**
+ * Fade-in utility class
+ * Can be applied to any element for entrance animation
+ */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.6s ease-out both;
+}
+
+/**
+ * Fade-in-up utility class
+ * For scroll-triggered content
+ */
+.fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+/**
+ * Scale-in utility class
+ * For cards and visual elements
+ */
+.scale-in {
+    opacity: 0;
+    animation: scaleIn 0.5s ease-out both;
+}
+
+/* ============================================
+   RESPONSIVE CONSIDERATIONS
+   ============================================ */
+
+/**
+ * Reduce animations on mobile for performance
+ */
+@media (max-width: 768px) {
+    .card:hover {
+        transform: translateY(-3px);
+    }
+
+    .btn:hover {
+        transform: translateY(-1px);
+    }
+
+    .feature-card:hover .icon-circle {
+        transform: scale(1.05);
+    }
+
+    /* Disable gradient animation on mobile */
+    .cta {
+        animation: none;
+    }
+}
